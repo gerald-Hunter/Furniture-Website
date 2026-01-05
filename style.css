@@ -1,0 +1,226 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.primary_color {
+    background-color: #f5f5f5;
+}
+body {
+    font-family: "Poppins", Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #013616;
+}
+
+.header-container {
+    padding: 5px 60px;
+}
+.default-container {
+    padding: 20px 80px;
+}
+p {
+    font-size: 14px;
+}
+
+.navbarIcons i {
+    text-shadow: 0 0 0 rgba(0, 0, 0, 1);
+    font-size: 17px;
+}
+
+.underline-link {
+    position: relative;
+    display: inline-block;
+}
+
+.underline-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: #013616;
+    border-radius: 10px;
+    transition: width 0.7s ease;
+}
+
+.underline-link:hover::after {
+    width: 100%;
+}
+
+.iconBold {
+    text-shadow: 0 0 0 rgb(1, 54, 22);
+}
+
+.color {
+    color: #013616;
+}
+.bg-color {
+    background-color: #013616;
+}
+.bg-color:hover {
+    background-color: #013616;
+}
+.wrapper::-webkit-scrollbar {
+    display: none; /* Chrome, Safari */
+}
+.wrapper {
+    /* Hide scrollbar everywhere */
+    -ms-overflow-style: none; /* IE and old Edge */
+    scrollbar-width: none; /* Firefox */
+}
+.chair-image {
+    background-image: url("chair.png");
+    background-size: contain;
+    background-position: right center;
+    background-repeat: no-repeat;
+}
+.sofa {
+    background-image: url("sofa.png");
+    background-size: contain;
+    background-position: 230px 10px;
+    background-repeat: no-repeat;
+}
+.light {
+    background-image: url("light.png");
+    background-size: contain;
+    background-position: 270px 10px;
+    background-repeat: no-repeat;
+}
+.product-icons,
+.countdown {
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    transform: translateY(10px);
+}
+
+/* Show them on hover */
+.product-box:hover .product-icons,
+.product-box:hover .countdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.Product-wrapper::-webkit-scrollbar {
+    display: none; /* Chrome, Safari */
+}
+.Product-wrapper {
+    /* Hide scrollbar everywhere */
+    -ms-overflow-style: none; /* IE and old Edge */
+    scrollbar-width: none; /* Firefox */
+}
+
+.feedback-profile1 {
+    background-image: url("https://t4.ftcdn.net/jpg/10/17/46/67/360_F_1017466748_sPimgAiwEJECag85DWHsrufuLsugsh6b.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.feedback-profile1b {
+    background-image: url("https://easy-peasy.ai/cdn-cgi/image/quality=80,format=auto,width=700/https://media.easy-peasy.ai/27feb2bb-aeb4-4a83-9fb6-8f3f2a15885e/40cb4f8b-ecd4-4639-9be1-7608a36e3b67.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.feedback-profile2a {
+    background-image: url("https://imageio.forbes.com/specials-images/imageserve/5f6a779460548326baf6d730//960x0.jpg?format=jpg&width=960");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.feedback-profile2b {
+    background-image: url("https://img.freepik.com/premium-photo/photo-young-beautiful-front-portrait-woman-cute-girl-model-face_763111-62927.jpg?w=360");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.feedback-profile3a {
+    background-image: url("https://img.freepik.com/free-photo/portrait-white-man-isolated_53876-40306.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.feedback-profile3b {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT807eu2kJstFwCANeh6Ely8KRkfQWAvSn__hvUCpI5Ud3-9fknH9O2KGm6h1VgwHeFv08&usqp=CAU");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.carousel-indicators [data-bs-target] {
+    background-color: black;
+    opacity: 0.5;
+}
+
+.carousel-indicators .active {
+    background-color: #013616;
+    opacity: 1;
+}
+
+.card .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
+}
+
+.card:hover .overlay {
+    opacity: 1;
+}
+input::placeholder {
+    color: #212529;
+}
+
+.g-chair {
+    background-image: url("g-chair.png");
+    background-size: 61%;
+    background-position: 400px 0;
+    background-repeat: no-repeat;
+}
+.w-chair {
+    background-image: url("w-chair.png");
+    background-size: contain;
+    background-position: 550px center;
+    background-repeat: no-repeat;
+}
+.sales-countdown {
+    font-family: "Orbitron", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 40px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: fit-content;
+    margin: 10px auto;
+}
+
+.sales-countdown h1 {
+    margin: 0;
+    font-size: 3rem;
+    color: #222;
+}
+
+.sales-countdown p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: gray;
+    text-align: center;
+}
+
+.sales-countdown .fs-4 {
+    font-size: 2rem;
+    color: #555;
+}
